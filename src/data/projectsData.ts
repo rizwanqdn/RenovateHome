@@ -1,0 +1,186 @@
+export interface Project {
+  id: string;
+  image: string;
+  title: string;
+  category: string;
+  description: string;
+  location: string;
+  duration: string;
+  budget: string;
+  client: string;
+  challenge: string;
+  solution: string;
+  gallery: string[];
+  features: string[];
+}
+
+export const projects: Project[] = [
+  {
+    id: 'modern-kitchen',
+    image: 'https://images.unsplash.com/photo-1760438492655-63efac635f61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxraXRjaGVuJTIwcmVub3ZhdGlvbiUyMG1vZGVybnxlbnwxfHx8fDE3NjUzNTcyNjR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    title: 'Modern Kitchen Renovation',
+    category: 'Kitchen',
+    description: 'A complete transformation of a dated 1980s kitchen into a modern culinary masterpiece with custom cabinetry, premium appliances, and a stunning island centerpiece.',
+    location: 'Beverly Hills, CA',
+    duration: '8 weeks',
+    budget: '$85,000 - $95,000',
+    client: 'Private Residence',
+    challenge: 'The existing kitchen had poor lighting, limited counter space, and outdated appliances. The layout was inefficient and the clients wanted an open concept that connected to their dining area.',
+    solution: 'We removed a non-load bearing wall to create an open floor plan, installed custom white shaker cabinets with soft-close mechanisms, added a large central island with seating, upgraded to professional-grade appliances, and installed quartz countertops with a waterfall edge.',
+    gallery: [
+      'https://images.unsplash.com/photo-1760438492655-63efac635f61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxraXRjaGVuJTIwcmVub3ZhdGlvbiUyMG1vZGVybnxlbnwxfHx8fDE3NjUzNTcyNjR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1763600422487-9700f3234436?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxraXRjaGVuJTIwcmVub3ZhdGlvbiUyMGRldGFpbHN8ZW58MXx8fHwxNzY1Mzc4ODcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1759238136859-b6fe007fe126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBpbnRlcmlvciUyMHJlbm92YXRpb258ZW58MXx8fHwxNzY1Mzc4NjM0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    ],
+    features: [
+      'Custom white shaker cabinets with soft-close drawers',
+      'Quartz countertops with waterfall edge island',
+      'Professional-grade stainless steel appliances',
+      'Under-cabinet LED lighting system',
+      'Porcelain tile backsplash in subway pattern',
+      'Hardwood flooring in natural oak finish',
+      'Pendant lighting over island',
+      'Wine cooler and beverage station',
+    ],
+  },
+  {
+    id: 'luxury-bathroom',
+    image: 'https://images.unsplash.com/photo-1758448018619-4cbe2250b9ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXRocm9vbSUyMHJlbm92YXRpb24lMjBsdXh1cnl8ZW58MXx8fHwxNzY1MjgyMTUxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    title: 'Luxury Bathroom',
+    category: 'Bathroom',
+    description: 'A spa-inspired master bathroom featuring premium fixtures, heated floors, a freestanding soaking tub, and a spacious walk-in shower with rainfall showerhead.',
+    location: 'Manhattan, NY',
+    duration: '6 weeks',
+    budget: '$65,000 - $75,000',
+    client: 'Penthouse Suite',
+    challenge: 'The clients wanted to transform their standard master bathroom into a luxury spa retreat while working within the existing footprint and dealing with complex plumbing requirements in a high-rise building.',
+    solution: 'We created a sophisticated design featuring marble-look porcelain tiles, a custom double vanity with vessel sinks, a frameless glass shower enclosure, radiant floor heating, and premium Kohler fixtures throughout. Smart lighting and a towel warmer added the finishing touches.',
+    gallery: [
+      'https://images.unsplash.com/photo-1758448018619-4cbe2250b9ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXRocm9vbSUyMHJlbm92YXRpb24lMjBsdXh1cnl8ZW58MXx8fHwxNzY1MjgyMTUxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1763485956232-45c74e1e8610?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBiYXRocm9vbSUyMGRldGFpbHN8ZW58MXx8fHwxNzY1Mzc4ODcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1759238136859-b6fe007fe126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBpbnRlcmlvciUyMHJlbm92YXRpb258ZW58MXx8fHwxNzY1Mzc4NjM0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    ],
+    features: [
+      'Freestanding soaking tub with floor-mount filler',
+      'Walk-in shower with rainfall and handheld showerheads',
+      'Heated porcelain tile flooring',
+      'Double vanity with quartz countertop',
+      'Frameless glass shower enclosure',
+      'Chrome and matte black fixtures',
+      'LED mirror with defogging feature',
+      'Built-in storage niches',
+    ],
+  },
+  {
+    id: 'contemporary-living',
+    image: 'https://images.unsplash.com/photo-1724582586529-62622e50c0b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsaXZpbmclMjByb29tJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzY1MzA4MDkzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    title: 'Contemporary Living Room',
+    category: 'Living Room',
+    description: 'An elegant living space transformation featuring custom built-ins, a modern fireplace surround, sophisticated lighting design, and premium hardwood flooring.',
+    location: 'Chicago, IL',
+    duration: '5 weeks',
+    budget: '$45,000 - $55,000',
+    client: 'Lakeshore Condo',
+    challenge: 'The living room felt dated and lacked character. The clients wanted a contemporary space that would be perfect for entertaining while maximizing storage and display areas.',
+    solution: 'We designed floor-to-ceiling custom built-ins flanking a redesigned fireplace with a sleek marble surround. New engineered hardwood floors, a coffered ceiling detail, and a layered lighting scheme including recessed lights and statement fixtures created a sophisticated ambiance.',
+    gallery: [
+      'https://images.unsplash.com/photo-1724582586529-62622e50c0b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsaXZpbmclMjByb29tJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzY1MzA4MDkzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1631679706909-1844bbd07221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsaXZpbmclMjByb29tfGVufDF8fHx8MTc2NTM0MDA2Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1659720879171-5fb849451fe4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGRlc2lnbiUyMGRldGFpbHN8ZW58MXx8fHwxNzY1MzQ2MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    ],
+    features: [
+      'Custom floor-to-ceiling built-in shelving',
+      'Modern fireplace with marble surround',
+      'Engineered hardwood flooring',
+      'Coffered ceiling detail',
+      'Recessed LED lighting with dimmer controls',
+      'Statement chandelier',
+      'Crown molding and baseboards',
+      'Neutral color palette with accent wall',
+    ],
+  },
+  {
+    id: 'master-bedroom',
+    image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwaW50ZXJpb3IlMjBkZXNpZ258ZW58MXx8fHwxNzY1MzAyODk5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    title: 'Master Bedroom Suite',
+    category: 'Bedroom',
+    description: 'A serene master bedroom retreat with custom closet system, tray ceiling detail, luxurious finishes, and a sophisticated color scheme.',
+    location: 'Austin, TX',
+    duration: '4 weeks',
+    budget: '$35,000 - $42,000',
+    client: 'Suburban Home',
+    challenge: 'The master bedroom lacked storage and personality. The clients wanted a calm, hotel-like retreat with ample closet space and modern amenities.',
+    solution: 'We installed a custom walk-in closet system with built-in dresser drawers and LED lighting, added a tray ceiling with cove lighting, installed plush carpeting, and created a feature wall with textured wallpaper. New windows with automated blackout shades completed the transformation.',
+    gallery: [
+      'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwaW50ZXJpb3IlMjBkZXNpZ258ZW58MXx8fHwxNzY1MzAyODk5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1704428382583-c9c7c1e55d94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwZGVzaWduJTIwbW9kZXJufGVufDF8fHx8MTc2NTM3ODg3MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1659720879171-5fb849451fe4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGRlc2lnbiUyMGRldGFpbHN8ZW58MXx8fHwxNzY1MzQ2MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    ],
+    features: [
+      'Custom walk-in closet organization system',
+      'Tray ceiling with cove lighting',
+      'Textured accent wall',
+      'Plush wall-to-wall carpeting',
+      'Automated blackout window treatments',
+      'Built-in USB charging stations',
+      'Ceiling fan with integrated lighting',
+      'Reading sconces with dimmer controls',
+    ],
+  },
+  {
+    id: 'home-office',
+    image: 'https://images.unsplash.com/photo-1646592491560-e121e097dcf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwb2ZmaWNlJTIwcmVub3ZhdGlvbnxlbnwxfHx8fDE3NjUzNzg2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    title: 'Home Office Transformation',
+    category: 'Office',
+    description: 'A functional and inspiring workspace featuring custom built-in desk, floor-to-ceiling bookshelves, and professional-grade technology integration.',
+    location: 'Seattle, WA',
+    duration: '3 weeks',
+    budget: '$28,000 - $35,000',
+    client: 'Remote Professional',
+    challenge: 'Converting an unused spare bedroom into a professional home office that could support video conferencing while providing ample storage for books and files.',
+    solution: 'We designed a custom built-in desk with cable management, installed floor-to-ceiling bookshelves, added acoustic panels for better sound quality, upgraded electrical with multiple outlets and USB ports, and installed professional lighting including a ring light for video calls.',
+    gallery: [
+      'https://images.unsplash.com/photo-1646592491560-e121e097dcf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwb2ZmaWNlJTIwcmVub3ZhdGlvbnxlbnwxfHx8fDE3NjUzNzg2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1614598389565-8d56eddd2f48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwb2ZmaWNlJTIwd29ya3NwYWNlfGVufDF8fHx8MTc2NTI2MTk4OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1659720879171-5fb849451fe4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGRlc2lnbiUyMGRldGFpbHN8ZW58MXx8fHwxNzY1MzQ2MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    ],
+    features: [
+      'Custom built-in desk with cable management',
+      'Floor-to-ceiling bookshelves',
+      'Acoustic wall panels',
+      'Professional LED lighting system',
+      'Multiple outlets and USB charging ports',
+      'Laminate flooring for easy chair movement',
+      'Sound-dampening door',
+      'Neutral backdrop for video conferencing',
+    ],
+  },
+  {
+    id: 'complete-redesign',
+    image: 'https://images.unsplash.com/photo-1759238136859-b6fe007fe126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBpbnRlcmlvciUyMHJlbm92YXRpb258ZW58MXx8fHwxNzY1Mzc4NjM0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    title: 'Full Interior Redesign',
+    category: 'Complete Renovation',
+    description: 'A comprehensive whole-home renovation transforming every room with cohesive design, modern finishes, and smart home integration throughout.',
+    location: 'San Francisco, CA',
+    duration: '16 weeks',
+    budget: '$250,000 - $280,000',
+    client: 'Victorian Home',
+    challenge: 'A century-old Victorian home needed complete modernization while preserving its historic charm. The project required updating all systems, reconfiguring layouts, and creating a cohesive design throughout.',
+    solution: 'We executed a complete gut renovation maintaining original architectural details like crown molding and hardwood floors where possible. Updated all electrical, plumbing, and HVAC systems. Opened up the floor plan, modernized the kitchen and bathrooms, added smart home technology, and created a consistent design aesthetic throughout all spaces.',
+    gallery: [
+      'https://images.unsplash.com/photo-1759238136859-b6fe007fe126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBpbnRlcmlvciUyMHJlbm92YXRpb258ZW58MXx8fHwxNzY1Mzc4NjM0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1631679706909-1844bbd07221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsaXZpbmclMjByb29tfGVufDF8fHx8MTc2NTM0MDA2Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      'https://images.unsplash.com/photo-1659720879171-5fb849451fe4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGRlc2lnbiUyMGRldGFpbHN8ZW58MXx8fHwxNzY1MzQ2MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    ],
+    features: [
+      'Complete electrical system upgrade',
+      'New HVAC with smart thermostat',
+      'Restored original hardwood floors',
+      'Modern kitchen with high-end appliances',
+      'Three renovated bathrooms',
+      'Smart home automation system',
+      'Energy-efficient windows throughout',
+      'Reconfigured floor plan for better flow',
+    ],
+  },
+];
